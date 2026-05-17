@@ -1,0 +1,17 @@
+{
+  "name": "Premium Portfolio",
+  "short_name": "Portfolio",
+  "description": "Premium Apple-inspired personal portfolio website",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#84a39f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    }
+  ]
+}
